@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Area of Rectangle</title>
+</head>
+<body>
+
+<script>
+    class Rectangle {
+        constructor(length, width) {
+            this.length = length;
+            this.width = width;
+        }
+
+        area() {
+            let a = this.length * this.width;
+            this.display();
+            document.write("Area of Rectangle: " + a);
+        }
+
+        display() {
+            document.write("Length: " + this.length + "<br>");
+            document.write("Width: " + this.width + "<br>");
+        }
+    }
+
+    let length = Number(prompt("Enter the length of rectangle:"));
+    let width = Number(prompt("Enter the width of rectangle:"));
+
+    if (length > 0 && width > 0) {
+        let r = new Rectangle(length, width);
+        r.area();
+    } else {
+        document.write("Please enter valid numbers.");
+    }
+</script>
+
+</body>
+</html>

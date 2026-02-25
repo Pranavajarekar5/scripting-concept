@@ -1,0 +1,39 @@
+<html>
+<body>
+
+<script>
+function findValues(a, b, c)
+{
+    var max, mid, min;
+
+    if ((a-b)*(a-c) > 0)
+        mid = a;
+    else if ((b-a)*(b-c) > 0)
+        mid = b;
+    else
+        mid = c;
+
+    if (a > b && a > c)
+        max = a;
+    else if (b > a && b > c)
+        max = b;
+    else
+        max = c;
+
+    if (a < b && a < c)
+        min = a;
+    else if (b < a && b < c)
+        min = b;
+    else
+        min = c;
+
+    document.write("Maximum: " + max + "<br>");
+    document.write("Medium: " + mid + "<br>");
+    document.write("Minimum: " + min);
+}
+
+findValues(7, 3, 5);
+</script>
+
+</body>
+</html>

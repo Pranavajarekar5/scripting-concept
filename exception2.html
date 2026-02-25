@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Username Validation</title>
+    <script>
+        function validateUsername() {
+            let username = document.getElementById("username").value;
+            let message = document.getElementById("message");
+
+            try {
+                if (username.trim() === "") {
+                    throw "Username cannot be empty!";
+                }
+
+                message.innerHTML = "Welcome, " + username + "!";
+            }
+            catch (error) {
+                message.innerHTML = error;
+            }
+            finally {
+                console.log("Validation completed.");
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <h2>Username Validation</h2>
+
+    <label>Enter Username:</label>
+    <input type="text" id="username"><br><br>
+
+    <button onclick="validateUsername()">Submit</button>
+
+    <h3 id="message"></h3>
+
+</body>
+</html>

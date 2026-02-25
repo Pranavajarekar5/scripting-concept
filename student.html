@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+</head>
+<body>
+
+<h2>Student Details</h2>
+<button onclick="showDetails()">Enter Student Details</button>
+
+<p id="output"></p>
+
+<script>
+class Student {
+    constructor(name, roll, course) {
+        this.name = name;
+        this.roll = roll;
+        this.course = course;
+    }
+
+    display() {
+        return "Name: " + this.name +
+               "<br>Roll No: " + this.roll +
+               "<br>Course: " + this.course;
+    }
+}
+
+function showDetails() {
+    var name = prompt("Enter student name:");
+    var roll = prompt("Enter roll number:");
+    var course = prompt("Enter course:");
+
+    var s1 = new Student(name, roll, course); // object
+    document.getElementById("output").innerHTML = s1.display();
+}
+</script>
+
+</body>
+</html>
